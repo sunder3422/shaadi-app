@@ -1,0 +1,66 @@
+[
+    {
+  "id": "u123456",
+  "name": "Amit Sharma",
+  "gender": "Male",
+  "age": 29,
+  "dob": "1996-04-15",
+  "email": "amit.sharma@example.com",
+  "phone": "+91-9876543210",
+  "address": {
+    "street": "123 MG Road",
+    "city": "Dehradun",
+    "state": "Uttarakhand",
+    "country": "India",
+    "pincode": "248001"
+  },
+  "profileImage": "assets/images/amit_profile.jpg",
+  "coverImage": "assets/images/amit_cover.jpg",
+  "bio": "Software Engineer, nature lover, and passionate about technology.",
+  "religion": "Hindu",
+  "caste": "Brahmin",
+  "height_cm": 175,
+  "weight_kg": 70,
+  "maritalStatus": "Single",
+  "education": "B.Tech in Computer Science",
+  "profession": "Software Engineer",
+  "company": "Tech Solutions Pvt Ltd",
+  "annualIncome": "12 LPA",
+  "hobbies": ["Trekking", "Photography", "Reading", "Traveling"],
+  "languages": ["Hindi", "English", "Garhwali"],
+  "family": {
+    "father": {
+      "name": "Rajesh Sharma",
+      "profession": "Retired Govt Officer"
+    },
+    "mother": {
+      "name": "Sunita Sharma",
+      "profession": "Homemaker"
+    },
+    "siblings": [
+      {
+        "name": "Priya Sharma",
+        "relation": "Sister",
+        "age": 25,
+        "profession": "Doctor"
+      }
+    ]
+  },
+  "preferences": {
+    "ageRange": [24, 30],
+    "heightRange_cm": [160, 175],
+    "maritalStatus": "Single",
+    "religion": "Hindu",
+    "caste": "Any",
+    "education": "Graduate or above",
+    "profession": "Any"
+  },
+  "socialLinks": {
+    "facebook": "https://facebook.com/amit.sharma",
+    "instagram": "https://instagram.com/amitsharma",
+    "linkedin": "https://linkedin.com/in/amitsharma"
+  },
+  "createdAt": "2025-07-31T10:00:00Z",
+  "lastActive": "2025-07-31T18:30:00Z"
+}
+]
